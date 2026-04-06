@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Productos Disponibles</h2>
+<img src="{{ url_for('static', filename='images/repuestos.jpg') }}" alt="Repuestos GabCell" style="max-width:100%; height:auto; border-radius:10px;">
+<ul>
+    <li>Celulares</li>
+    <li>Repuestos</li>
+    <li>Accesorios</li>
+</ul>
+{% endblock %}

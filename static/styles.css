@@ -1,0 +1,27 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f9f9f9; }
+header { background-color: #4CAF50; color: white; padding: 10px 20px; }
+.header-top h1 { margin: 0; font-size: 1.5em; text-align: center; }
+.navbar { position: relative; background-color: #333; }
+.navbar .menu { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; }
+.navbar .menu li { margin: 0; }
+.navbar .menu li a { display: block; color: white; padding: 10px 15px; text-decoration: none; }
+.navbar .menu li a:hover { background-color: #575757; }
+.menu-icon { display: none; font-size: 1.8em; padding: 10px 20px; cursor: pointer; }
+#menu-toggle { display: none; }
+@media (max-width: 768px) {
+    .navbar .menu { display: none; flex-direction: column; }
+    #menu-toggle:checked + .menu { display: flex; }
+    .menu-icon { display: block; color: white; }
+}
+
+main { padding: 20px; max-width: 1000px; margin: auto; }
+footer { background-color: #333; color: white; text-align: center; padding: 10px; margin-top: 20px; }
+
+.form-inventario input, .form-inventario button { padding: 5px; margin: 3px; }
+.buscar-producto input, .buscar-producto button { padding: 5px; margin: 3px; }
+.tabla-inventario { width: 100%; border-collapse: collapse; margin-top: 10px; }
+.tabla-inventario th, .tabla-inventario td { border: 1px solid #333; padding: 5px 10px; text-align: center; }
+.tabla-inventario th { background-color: #4CAF50; color: white; }
+.tabla-inventario tr:nth-child(even) { background-color: #f2f2f2; }
+.tabla-inventario a, .tabla-inventario button { margin: 0 3px; padding: 3px 6px; text-decoration: none; background-color: #2196F3; color: white; border: none; cursor: pointer; }
+.tabla-inventario a:hover, .tabla-inventario button:hover { background-color: #0b7dda; }

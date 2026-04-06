@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Iniciar Sesión</h2>
+<form method="POST" style="max-width: 400px; margin:auto;">
+    <input type="text" name="usuario" placeholder="Usuario" required style="width:100%; padding:8px; margin:5px 0;">
+    <input type="password" name="contrasena" placeholder="Contraseña" required style="width:100%; padding:8px; margin:5px 0;">
+    <button type="submit" style="padding:10px 20px; background-color:#4CAF50; color:white; border:none; cursor:pointer;">Ingresar</button>
+</form>
+
+{% with messages = get_flashed_messages(with_categories=true) %}
+  {% if messages %}
+    <ul style="color:red; text-align:center;">
+      {% for category, message in messages %}
+        <li>{{ message }}</li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+{% endwith %}
+{% endblock %}
